@@ -1,0 +1,13 @@
+
+["Level Plate Settings"]
+	#Determines when entity levels are rendered: ALWAYS, NEVER, or LOOKING_AT (only when the player is looking directly at/near the entity).
+	#Allowed Values: ALWAYS, NEVER, LOOKING_AT
+	"Render Behavior" = "LOOKING_AT"
+	"Maximum render distance" = 64.0
+	"Level text X offset" = 0
+	"Level text Y offset" = 0
+	"Level text relative size" = 0.025
+
+["Entity Settings"]
+	"Entities with hidden levels" = []
+
